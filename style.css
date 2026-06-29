@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div-1 {
+    position: relative;
+}
+
+.sky {
+    width: 100%;
+    height: 40vh;
+}
+
+.home {
+    width: 100%;
+    height: 50vh;
+    position: absolute;
+    display: block;
+    top: 10%;
+}
+
+.bird-1 {
+    width: 15%;
+    height: 30vh;
+    position: absolute;
+    display: block;
+    left: 700px;
+    top: -30px;
+}
+
+.bird-2 {
+    width: 15%;
+    height: 30vh;
+    position: absolute;
+    display: block;
+    left: 300px;
+    top: -30px;
+}
+
+.heli {
+    width: 200px;
+    height: 50vh;
+    position: absolute;
+    display: block;
+    right: 0px;
+    top: -90px;
+    animation: heli 4s linear infinite ;
+}
+
+@keyframes heli {
+    from {
+        right: 0px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+.aero {
+    width: 150px;
+    height: 10vh;
+    position: absolute;
+    display: block;
+    right: 0px;
+    top: 110px;
+    animation: aero 2s linear infinite ;
+}
+
+@keyframes aero {
+    from {
+        right: 0px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+.walkway {
+    background-color: green;
+    height: 60px;
+    width: 100%;
+    position: absolute;
+    top: 120%;
+}
+
+/* section 2 */
+
+.div-1 {
+    position: relative;
+}
+
+.road {
+    width: 100%;
+    height: 18vh;
+    position: absolute;
+    display: block;
+    top: 59%;
+}
+
+.midroad {
+    background-color: black;
+    height: 22px;
+    width: 100%;
+    position: absolute;
+    top: 77%;
+}
+
+.road-2 {
+    width: 100%;
+    height: 18vh;
+    position: absolute;
+    display: block;
+    top: 80%;
+}
+
+.man-1 {
+    width: 150px;
+    height: 20vh;
+    position: absolute;
+    display: block;
+    left: 0px;
+    top: 190px;
+    animation: man1 21s linear infinite ;
+}
+
+@keyframes man1 {
+    from {
+        left: 0px;
+    }
+    to {
+        left: 100%;
+    }
+}
+.man-2 {
+    width: 150px;
+    height: 20vh;
+    position: absolute;
+    display: block;
+    left: 0px;
+    top: 220px;
+    animation: man1 15s linear infinite ;
+}
+
+@keyframes man2 {
+    from {
+        left: 0px;
+    }
+    to {
+        left: 100%;
+    }
+}
+.man-3 {
+    width: 150px;
+    height: 20vh;
+    position: absolute;
+    display: block;
+    right: 0px;
+    top: 205px;
+    animation: man3 34s linear infinite ;
+}
+
+@keyframes man3 {
+    from {
+        right: 0px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+.car-taxi {
+    position: absolute;
+    width: 120px;
+    left: 0px;
+    bottom: 160px;
+    animation: taxi 15s linear infinite ;
+}
+
+@keyframes taxi {
+    from {
+        left: 0px;
+    }
+    to {
+        left: 100%;
+    }
+}
+
+.car-white {
+    position: absolute;
+    width: 120px;
+    left: 0px;
+    bottom: -10px;
+    animation: whitecar 3s linear infinite ;
+}
+
+@keyframes whitecar {
+    from {
+        left: 0px;
+    }
+    to {
+        left: 100%;
+    }
+}
+
+.car-3 {
+    position: absolute;
+    width: 120px;
+    right: 0px;
+    bottom: 25px;
+    animation: car 8s linear infinite ;
+}
+
+@keyframes car {
+    from {
+        right: 0px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+.car-red {
+    position: absolute;
+    width: 120px;
+    right: 0px;
+    bottom: 130px;
+    animation: redcar 5s linear infinite ;
+}
+
+@keyframes redcar {
+    from {
+        right: 0px;
+    }
+    to {
+        right: 100%;
+    }
+}
+
+.lamp-1 {
+    position: absolute;
+    width: 90px;
+    right: 20%;
+    top: 293px;
+}
+.lamp-2 {
+    position: absolute;
+    width: 90px;
+    right: 40%;
+    top: 208px;
+}
+.lamp-3 {
+    position: absolute;
+    width: 90px;
+    right: 60%;
+    top: 208px;
+}
+.lamp-4 {
+    position: absolute;
+    width: 90px;
+    right: 80%;
+    top: 208px;
+}
+
+
+.lamp-5 {
+    position: absolute;
+    width: 90px;
+    left: 80%;
+    bottom: 100px;
+    transform: scaleX(-1);
+}
+
+.lamp-6 {
+    position: absolute;
+    width: 90px;
+    left: 60%;
+    bottom: 100px;
+    transform: scaleX(-1);
+}
+
+.lamp-7 {
+    position: absolute;
+    width: 90px;
+    left: 40%;
+    bottom: 100px;
+    transform: scaleX(-1);
+}
+
+.lamp-8 {
+    position: absolute;
+    width: 90px;
+    left: 20%;
+    bottom: 100px;
+    transform: scaleX(-1);
+}
